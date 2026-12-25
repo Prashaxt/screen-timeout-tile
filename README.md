@@ -6,16 +6,9 @@ A minimal Android Quick Settings tile that lets you cycle through screen timeout
 
 ## What it does
 
-Adds a tile to your Quick Settings panel. Every tap cycles through a set of screen timeout values:
+Adds a tile to your Quick Settings panel. Every tap moves to the next longer timeout, then wraps back to 15 seconds:
 
-| Tap | Timeout |
-|-----|---------|
-| 1 | 15 seconds |
-| 2 | 30 seconds |
-| 3 | 1 minute |
-| 4 | 2 minutes |
-| 5 | 5 minutes |
-| 6 | 10 minutes |
+15 seconds → 30 seconds → 1 minute → 2 minutes → 5 minutes → 10 minutes
 
 Each level has its own icon so you can tell at a glance what timeout is currently active.
 
@@ -60,16 +53,15 @@ Tap the tile anytime to cycle to the next timeout duration.
 ## Tech Stack
 
 - Kotlin
-- Jetpack Compose
+- Plain Android views (no libraries)
 - TileService API
-- Material3
 
 ---
 
 ## Project Structure
 
 ```
-app/src/main/java/com/example/screentimeouttile/
+app/src/main/java/com/timeout/
 ├── MainActivity.kt         # Permission screen + onboarding UI
 └── TimeoutTileService.kt   # Quick Settings tile logic
 ```
@@ -82,9 +74,14 @@ app/src/main/java/com/example/screentimeouttile/
 # Debug
 ./gradlew assembleDebug
 
-# Release
+# Release (small, but unsigned: it will not install as is)
 ./gradlew assembleRelease
+
+# Unit test
+./gradlew test
 ```
+
+For a small APK you can install, use **Build → Generate Signed App Bundle / APK** in Android Studio and pick the release variant.
 
 Output: `app/build/outputs/apk/`
 

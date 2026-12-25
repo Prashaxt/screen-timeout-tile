@@ -1,3 +1,16 @@
 <resources>
     <string name="app_name">Screen Timeout Tile</string>
+    <string name="tile_label">Timeout</string>
+    <string name="permission_title">Permission needed</string>
+    <string name="permission_body">This app needs permission to change screen timeout.</string>
+    <string name="grant">Grant Permission</string>
+    <string name="active_title">Tile is active</string>
+    <string name="active_body">Add the tile to your Quick Settings panel and tap to change screen timeout/sleep time.</string>
+    <string name="tile_enabled">Tile enabled</string>
+    <string name="tile_on">Tap tile cycles timeout</string>
+    <string name="tile_paused">Tile taps are paused</string>
+    <string name="how_to_add">How to add</string>
+    <string name="step_1">Step 1: Swipe down to open your notification/quick settings panel</string>
+    <string name="step_2">Step 2: Tap the edit icon</string>
+    <string name="step_3">Step 3: Find the Timeout tile and drag it among your existing tiles</string>
 </resources>

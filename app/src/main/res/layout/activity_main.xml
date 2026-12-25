@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="32dp">
+
+        <!-- Shown until Write Settings is granted -->
+        <LinearLayout
+            android:id="@+id/request"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:importantForAccessibility="no"
+                android:text="⏱"
+                android:textSize="64sp" />
+
+            <TextView style="@style/Title" android:text="@string/permission_title" />
+            <TextView style="@style/Body" android:text="@string/permission_body" />
+
+            <Button
+                android:id="@+id/grant"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/button"
+                android:minHeight="50dp"
+                android:stateListAnimator="@null"
+                android:text="@string/grant"
+                android:textAllCaps="false"
+                android:textColor="@color/on_primary"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/granted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:importantForAccessibility="no"
+                android:text="✓"
+                android:textColor="@color/primary"
+                android:textSize="64sp" />
+
+            <TextView style="@style/Title" android:text="@string/active_title" />
+            <TextView style="@style/Body" android:text="@string/active_body" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:labelFor="@+id/tile_enabled"
+                        android:text="@string/tile_enabled"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/tile_state"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="?android:attr/textColorSecondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <Switch
+                    android:id="@id/tile_enabled"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:switchMinWidth="52dp"
+                    android:thumb="@drawable/switch_thumb"
+                    android:thumbTint="@null"
+                    android:track="@drawable/switch_track"
+                    android:trackTint="@null" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Body"
+                android:layout_marginTop="32dp"
+                android:text="@string/how_to_add"
+                android:textColor="?android:attr/textColorPrimary"
+                android:textStyle="bold" />
+
+            <TextView style="@style/Step" android:text="@string/step_1" />
+            <TextView style="@style/Step" android:text="@string/step_2" />
+            <TextView style="@style/Step" android:text="@string/step_3" />
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>

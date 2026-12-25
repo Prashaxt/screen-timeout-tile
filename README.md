@@ -6,7 +6,7 @@ A minimal Android Quick Settings tile that lets you cycle through screen timeout
 
 ## What it does
 
-Adds a tile to your Quick Settings panel. Every tap moves to the next longer timeout, then wraps back to 15 seconds:
+Adds a tile to your Quick Settings panel. Every tap moves to the next longer timeout you have ticked in the app, then wraps to the shortest one. All are ticked by default:
 
 15 seconds → 30 seconds → 1 minute → 2 minutes → 5 minutes → 10 minutes
 
@@ -31,6 +31,8 @@ Each level has its own icon so you can tell at a glance what timeout is currentl
 On first launch, the app will ask for **Write Settings** permission. Tap **Grant Permission** and allow it from the system screen.
 
 ### 2. Add the Tile
+
+On Android 13 and newer, tap **Add tile** in the app. Otherwise:
 
 1. Swipe down twice to open the Quick Settings panel
 2. Tap the pencil / edit icon to enter edit mode

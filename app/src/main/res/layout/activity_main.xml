@@ -31,16 +31,8 @@
 
             <Button
                 android:id="@+id/grant"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="32dp"
-                android:background="@drawable/button"
-                android:minHeight="50dp"
-                android:stateListAnimator="@null"
-                android:text="@string/grant"
-                android:textAllCaps="false"
-                android:textColor="@color/on_primary"
-                android:textSize="16sp" />
+                style="@style/PillButton"
+                android:text="@string/grant" />
         </LinearLayout>
 
         <LinearLayout
@@ -52,15 +44,6 @@
             android:orientation="vertical"
             android:visibility="gone">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:importantForAccessibility="no"
-                android:text="✓"
-                android:textColor="@color/primary"
-                android:textSize="64sp" />
-
-            <TextView style="@style/Title" android:text="@string/active_title" />
             <TextView style="@style/Body" android:text="@string/active_body" />
 
             <LinearLayout
@@ -106,15 +89,55 @@
             </LinearLayout>
 
             <TextView
+                android:id="@+id/presets_title"
                 style="@style/Body"
                 android:layout_marginTop="32dp"
-                android:text="@string/how_to_add"
+                android:gravity="start"
+                android:paddingHorizontal="8dp"
+                android:text="@string/choose_timeouts"
                 android:textColor="?android:attr/textColorPrimary"
                 android:textStyle="bold" />
 
-            <TextView style="@style/Step" android:text="@string/step_1" />
-            <TextView style="@style/Step" android:text="@string/step_2" />
-            <TextView style="@style/Step" android:text="@string/step_3" />
+            <GridLayout
+                android:id="@+id/presets"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:columnCount="3"
+                android:paddingHorizontal="8dp" />
+
+            <Button
+                android:id="@+id/add_tile"
+                style="@style/PillButton"
+                android:text="@string/add_tile"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tile_added"
+                style="@style/Body"
+                android:layout_marginTop="32dp"
+                android:text="@string/tile_added"
+                android:textColor="@color/primary"
+                android:textSize="16sp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/how_to"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Body"
+                    android:layout_marginTop="32dp"
+                    android:text="@string/how_to_add"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:textStyle="bold" />
+
+                <TextView style="@style/Step" android:text="@string/step_1" />
+                <TextView style="@style/Step" android:text="@string/step_2" />
+                <TextView style="@style/Step" android:text="@string/step_3" />
+            </LinearLayout>
         </LinearLayout>
     </FrameLayout>
 </ScrollView>
